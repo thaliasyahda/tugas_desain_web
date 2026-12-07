@@ -1,14 +1,25 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Latihan Web - Thalia</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/darkmode-js@1.5.7/lib/darkmode-js.min.js"></script>
+        <script>
+        function addDarkmodeWidget() {
+            new Darkmode().showWidget();
+        }
+        window.addEventListener('load', addDarkmodeWidget);
+        </script>
+        
     <style>
         * {
             box-sizing: border-box;
@@ -82,7 +93,7 @@
             border-radius: 8px;
             overflow-wrap: break-word;
         }
-
+        
         .samping .profil {
             width: 150px;
             height: 150px;
@@ -199,11 +210,12 @@
 
     <div class="layout">
 
-        <div class="samping">
+        <div data-aos="fade-right" class="samping">
             <h3>Tentang Penulis</h3>
 
+            <div data-aos="zoom-out">
             <img src="profile.jpg" class="profil" alt="Foto Thalia">
-
+            </div>
             <p>
                 Hallo! Saya Thalia Syahda Zildawati.
                 Saya merupakan mahasiswa semester 3 Program Studi
@@ -212,7 +224,7 @@
             </p>
         </div>
 
-        <div class="tengah">
+        <div data-aos="fade-left" class="tengah">
             <h3>Konten</h3>
         </div>
 
@@ -221,6 +233,10 @@
     <div class="kaki">
         <h3>Footer</h3>
     </div>
+
+<script>
+  AOS.init();
+</script>
 
 </body>
 </html>
