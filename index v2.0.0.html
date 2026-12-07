@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Web - Thalia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(215, 219, 242);
+            font-family: 'Roboto', sans-serif;
+            margin: auto;
+            width: 90%;
+            max-width: 1200px;
+            font-size: 12pt;
+            color: rgb(51, 52, 68);
+        }
+
+        .kepala {
+            padding: 10px;
+            text-align: center;
+            background-color: rgb(146, 153, 200);
+            border-bottom: 2px solid rgb(85, 93, 146);
+            margin-bottom: 20px;
+        }
+
+        .menu {
+            background-color: rgb(177, 184, 225);
+            text-align: center;
+            padding: 8px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu ul li {
+            display: inline-block;
+            margin-right: 15px;
+            padding: 8px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: black;
+            display: inline-block;
+            padding: 5px;
+        }
+
+        .menu a:hover {
+            background-color: rgb(130, 137, 180);
+            transition: .2s ease-in-out;
+            border-radius: 8px;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 280px minmax(0, 1fr);
+            gap: 20px;
+            align-items: start;
+        }
+
+        .samping {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            background-color: white;
+            border: 1px solid rgb(177, 184, 225);
+            border-radius: 8px;
+            overflow-wrap: break-word;
+        }
+
+        .samping .profil {
+            width: 150px;
+            height: 150px;
+            max-width: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .samping h3 {
+            margin-top: 0;
+            padding-top: 20px;
+        }
+
+        .tengah {
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 15px;
+            min-height: 395px;
+            background-color: white;
+            border: 1px solid rgb(177, 184, 225);
+            border-radius: 8px;
+            overflow-wrap: break-word;
+        }
+
+        .kaki {
+            background-color: rgb(177, 184, 225);
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            body {
+                width: 95%;
+            }
+
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            .samping {
+                margin-bottom: 0;
+            }
+
+            .tengah {
+                min-height: 300px;
+            }
+        }
+
+        @media only screen and (max-width: 480px) {
+            body {
+                width: 95%;
+                font-size: 11pt;
+            }
+
+            .kepala {
+                padding: 15px 8px;
+            }
+
+            .kepala h1 {
+                font-size: 22px;
+            }
+
+            .menu {
+                padding: 5px;
+            }
+
+            .menu ul li {
+                margin: 2px;
+                padding: 5px;
+            }
+
+            .menu a {
+                font-size: 13px;
+                padding: 5px;
+            }
+
+            .samping {
+                padding: 12px;
+            }
+
+            .samping .profil {
+                width: 130px;
+                height: 130px;
+            }
+
+            .tengah {
+                min-height: 200px;
+                padding: 12px;
+            }
+
+            .kaki {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="kepala">
+        <h1>Thalia Syahda Zildawati</h1>
+    </div>
+
+    <div class="menu">
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Profil</a></li>
+            <li><a href="#">Artikel</a></li>
+            <li><a href="#">Porto</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </div>
+
+    <div class="layout">
+
+        <div class="samping">
+            <h3>Tentang Penulis</h3>
+
+            <img src="profile.jpg" class="profil" alt="Foto Thalia">
+
+            <p>
+                Hallo! Saya Thalia Syahda Zildawati.
+                Saya merupakan mahasiswa semester 3 Program Studi
+                Pendidikan Teknologi Informasi dan Komunikasi
+                di Universitas Muhammadiyah Kuningan.
+            </p>
+        </div>
+
+        <div class="tengah">
+            <h3>Konten</h3>
+        </div>
+
+    </div>
+
+    <div class="kaki">
+        <h3>Footer</h3>
+    </div>
+
+</body>
+</html>
